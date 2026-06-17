@@ -1,18 +1,2 @@
-//
-//  Item.swift
-//  doodleaday
-//
-//  Created by Stephanie Zhou on 6/1/26.
-//
-
+// Item.swift — unused, kept for project compatibility
 import Foundation
-import SwiftData
-
-@Model
-final class Item {
-    var timestamp: Date
-    
-    init(timestamp: Date) {
-        self.timestamp = timestamp
-    }
-}
